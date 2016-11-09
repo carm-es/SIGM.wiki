@@ -1,5 +1,3 @@
-# Manual de Instalación AL SIGM
-
 > *Este documento se ha migrado desde el original:
 [Documentación/5 Manuales y documentación técnica/Documentación técnica/Instalación y Configuración/SGM_2012_10_Manual Instalación AL SIGM.pdf](pdfs/SGM_2012_10_Manual_Instalacion_ALSIGM.pdf) en [https://github.com/e-admin/alsigm/releases/download/Documentacion/Documentacion_ALSIGM_3.0.rar](https://github.com/e-admin/alsigm/releases/download/Documentacion/Documentacion_ALSIGM_3.0.rar)*
 
